@@ -1,0 +1,18 @@
+[
+    {
+        "imie": "Anna",
+        "wiek": 28,
+        "adres": {
+            "miasto": "Warszawa",
+            "kod": "00-001"
+        }
+    },
+    {
+        "imie": "Jan",
+        "wiek": 35,
+        "adres": {
+            "miasto": "Kraków",
+            "kod": "30-001"
+        }
+    }
+]
